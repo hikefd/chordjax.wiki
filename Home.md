@@ -7,9 +7,9 @@ italic ...
 
 ## Symbols
 
-|  | sharp | flat | plus | minus | triad | dim | half dim | slash |
+|  | sharp | flat | plus | minus | triad | dim | half dim | slash | natural |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| symbolic | ♯ | ♭ | + | - | △ | ○⭘ | ∅ | / |  |
+| symbolic | ♯ | ♭ | + | - | △ | ○⭘ | ∅ | / |  | ♮ |
 | ASCII | # | b | + | - | _&?_ | o | _%?_ | / | // |
 | math |  |  | + | - | ∆⊿ | ∘ | ∅⌀ | ∕⧸ |  |
 | Greek |  |  | ✚ |  | Δ | ο | Φ | |  |
